@@ -1,93 +1,285 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Mission-2022</title>
-    <link rel="icon" type="image/x-icon" href="images/favicon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Island+Moments&family=Oswald:wght@500&family=Yeseva+One&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasnimul Fahim Tanvir | Computational Nuclear Engineering Portfolio</title>
+  <meta name="description" content="Academic and research portfolio of Tasnimul Fahim Tanvir, MIET — M.Sc. Researcher in Nuclear Engineering specializing in Monte Carlo reactor physics, OpenMC neutronics, and high-performance scientific computing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
-    <section class="intro">
-        <div class="intro-flex">
-            <div class="sideborder">
-                <h1>Stay Focused on</h1>
-                <h1><span>Mission-2022</span></h1>
-            </div>
-            <p>Started my journey with Programming Hero to became a full stack web developer. I don't know that I can do it, but I need to work more, and make the mission-2022 successful.</p>
-            <a class="link-button" target="blank" href="https://www.instagram.com/fahimtanvir21">See more</a>
-           
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Tasnimul Fahim Tanvir Home">
+        <span class="brand-hex" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <polygon points="12 2 20.66 7 20.66 17 12 22 3.34 17 3.34 7 12 2"></polygon>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Tasnimul Fahim Tanvir</span>
+          <span class="brand-sub">Nuclear Engineering &amp; Scientific Computing</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html" class="active">Overview</a></li>
+          <li><a href="research.html">Research & Publications</a></li>
+          <li><a href="experience.html">Experience & Leadership</a></li>
+          <li><a href="skills.html">Technical Skills</a></li>
+          <li><a href="moocs.html">MOOCs & Training</a></li>
+          <li><a href="affiliations.html">Affiliations & Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero-nuclear">
+    <!-- Subtle Vector Hexagonal Lattice & Neutron Flux Orbitals -->
+    <svg class="hero-lattice-bg" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="hexGrid" width="60" height="52" patternUnits="userSpaceOnUse">
+          <polygon points="30,2 56,17 56,47 30,62 4,47 4,17" fill="none" stroke="#2997ff" stroke-width="0.8" />
+        </pattern>
+      </defs>
+      <rect width="1200" height="500" fill="url(#hexGrid)" />
+      <circle cx="960" cy="240" r="190" fill="none" stroke="#2997ff" stroke-width="1" stroke-dasharray="6 6" />
+      <circle cx="960" cy="240" r="130" fill="none" stroke="#30d158" stroke-width="1" />
+    </svg>
+
+    <div class="container hero-grid-layout">
+      <div>
+        <div class="hero-eyebrow">Computational Nuclear Engineering &bull; Monte Carlo Reactor Physics</div>
+        <h1>Tasnimul Fahim Tanvir</h1>
+        <p class="hero-credentials">MIET (UK) &bull; M.Sc. Researcher, Department of Nuclear Engineering, CUET &bull; B.Sc. in Electrical &amp; Electronic Engineering</p>
+        <p class="hero-summary">
+          Nuclear engineering researcher specializing in <strong>Monte Carlo neutron transport</strong>, <strong>burnable absorber optimization</strong>, <strong>reactor core neutronics</strong>, and <strong>high-performance scientific computing (HPC)</strong>. Research focuses on OpenMC full-assembly modeling and fuel depletion in VVER-1200 cores, with first- and corresponding-author publication in <em>Nuclear Engineering and Technology</em> (SCIE Q1), supported by an engineering foundation in electrical power systems and applied machine learning.
+        </p>
+        <div class="hero-actions">
+          <a href="research.html" class="btn btn-primary">Publications &amp; Research</a>
+          <a href="https://linkedin.com/in/fahimtanvir21" target="_blank" rel="noopener" class="btn btn-outline-light">LinkedIn</a>
+          <a href="https://orcid.org/0000-0003-0138-8679" target="_blank" rel="noopener" class="btn btn-orcid">ORCID: 0000-0003-0138-8679</a>
         </div>
-        <div class="intro-flex">
-            <img src="images/person-0.png" alt="sample-men-photo">
+        <div class="profile-links-bar" aria-label="Researcher Indexes and Contact">
+          <a href="https://scholar.google.com/citations?user=HHUbrZkAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener" class="profile-pill">Google Scholar</a>
+          <a href="https://www.researchgate.net/profile/Tasnimul-Fahim-Tanvir" target="_blank" rel="noopener" class="profile-pill">ResearchGate</a>
+          <a href="mailto:tasnimul.fahim.tanvir@gmail.com" class="profile-pill">tasnimul.fahim.tanvir@gmail.com</a>
         </div>
+      </div>
+
+      <!-- Technical Reactor Lattice Schematic Card (Vector Diagram with Well-Separated Bottom Legend) -->
+      <div class="reactor-schematic-card" aria-hidden="true">
+        <div class="schematic-header">
+          <span>VVER-1200 TVSA-12 Lattice</span>
+          <span>OpenMC &bull; ENDF/B-VIII.0</span>
+        </div>
+        <svg viewBox="0 0 260 250" width="100%" height="auto" style="display:block; margin:0 auto;">
+          <!-- Outer Hexagonal Assembly Boundary (Ends at y=206) -->
+          <polygon points="130,10 222,63 222,153 130,206 38,153 38,63" fill="rgba(41,151,255,0.08)" stroke="#2997ff" stroke-width="2" />
+          <polygon points="130,22 211,69 211,147 130,194 49,147 49,69" fill="none" stroke="rgba(134,134,139,0.4)" stroke-width="1" stroke-dasharray="3 3" />
+          <!-- Central Instrumentation Tube -->
+          <circle cx="130" cy="108" r="8" fill="#30d158" stroke="#bbf7d0" stroke-width="1.5" />
+          <!-- Ring 1 Fuel & Guide Pins -->
+          <circle cx="130" cy="80" r="6" fill="#2997ff" />
+          <circle cx="154" cy="94" r="6" fill="#2997ff" />
+          <circle cx="154" cy="122" r="6" fill="#2997ff" />
+          <circle cx="130" cy="136" r="6" fill="#2997ff" />
+          <circle cx="106" cy="122" r="6" fill="#2997ff" />
+          <circle cx="106" cy="94" r="6" fill="#2997ff" />
+          <!-- Ring 2 Discrete Er2O3 Burnable Absorber & Fuel Pins -->
+          <circle cx="130" cy="52" r="6.5" fill="#ff9f0a" stroke="#fde68a" stroke-width="1.2" />
+          <circle cx="155" cy="66" r="5.5" fill="#0071e3" />
+          <circle cx="179" cy="80" r="6.5" fill="#ff9f0a" stroke="#fde68a" stroke-width="1.2" />
+          <circle cx="179" cy="108" r="5.5" fill="#0071e3" />
+          <circle cx="179" cy="136" r="6.5" fill="#ff9f0a" stroke="#fde68a" stroke-width="1.2" />
+          <circle cx="155" cy="150" r="5.5" fill="#0071e3" />
+          <circle cx="130" cy="164" r="6.5" fill="#ff9f0a" stroke="#fde68a" stroke-width="1.2" />
+          <circle cx="105" cy="150" r="5.5" fill="#0071e3" />
+          <circle cx="81" cy="136" r="6.5" fill="#ff9f0a" stroke="#fde68a" stroke-width="1.2" />
+          <circle cx="81" cy="108" r="5.5" fill="#0071e3" />
+          <circle cx="81" cy="80" r="6.5" fill="#ff9f0a" stroke="#fde68a" stroke-width="1.2" />
+          <circle cx="105" cy="66" r="5.5" fill="#0071e3" />
+          <!-- Legend Row Positioned Cleanly Below Core Boundary -->
+          <circle cx="26" cy="233" r="4.2" fill="#2997ff" />
+          <text x="35" y="236" fill="#d2d2d7" font-size="8.8" font-family="monospace">UO2 Fuel</text>
+          <circle cx="96" cy="233" r="4.2" fill="#f59e0b" />
+          <text x="105" y="236" fill="#ffd60a" font-size="8.8" font-family="monospace">Er2O3 Absorber</text>
+          <circle cx="195" cy="233" r="4.2" fill="#30d158" />
+          <text x="204" y="236" fill="#bbf7d0" font-size="8.8" font-family="monospace">Guide</text>
+        </svg>
+        <div class="schematic-caption">
+          <span>331-Pin Hexagonal Core</span>
+          <span>60 MWd/kgU Depletion</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container stats-ribbon">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-value">SCIE Q1</div>
+        <div class="stat-label">First &amp; Corresponding Author (<em>Nucl. Eng. Technol.</em>)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">~42 Days</div>
+        <div class="stat-label">Cumulative MPI/SLURM HPC Campaign Runtime</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">9 Specs / 69</div>
+        <div class="stat-label">Completed University MOOCs (95.6% Mean Grade)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">MIET &bull; IEEE</div>
+        <div class="stat-label">Chartered Institution &amp; Society Memberships</div>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- Research Interests -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Research Interests</h2>
+        <span class="section-tag">Core Focus Areas</span>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="badge badge-navy" style="margin-bottom:0.6rem;">Reactor Physics</span>
+          <h3>Monte Carlo Neutronics &amp; Core Analysis</h3>
+          <p>High-fidelity pin-cell and full-assembly stochastic transport modeling using OpenMC, MCNP6, and SERPENT with ENDF/B-VIII.0 cross-section libraries.</p>
+        </div>
+        <div class="card">
+          <span class="badge badge-teal" style="margin-bottom:0.6rem;">Fuel Cycles &amp; Safety</span>
+          <h3>Burnable Absorbers &amp; Accident-Tolerant Fuels</h3>
+          <p>Full-cycle isotopic depletion, reactivity swing control, temperature feedback coefficients, and SMR accident-tolerant fuel (ATF) neutronics.</p>
+        </div>
+        <div class="card">
+          <span class="badge badge-navy" style="margin-bottom:0.6rem;">Scientific Computing</span>
+          <h3>HPC Workflows &amp; ML for Energy Systems</h3>
+          <p>Parallel MPI/SLURM simulation campaigns on multi-node clusters, automated HDF5/Python analysis pipelines, and machine learning diagnostics for power systems.</p>
+        </div>
+      </div>
     </section>
-    <section>
-        <h1 style="text-align: center;">My Mission in <span >2022</span></h1>
-        <div class="mission">
-            <div style="background-color: rgb(199, 118, 118);" class="mission-flex">
-                <img src="images/illustrator-1.png" alt="sample-animation">
-                <h2>Mission</h2>
-                <p>WORK HARD IN RIGHT WAY TO BECOME A SUCCESSFUL WEB DEVELOPER</p>
-            </div>
-            <div style="background-color: rgb(206, 92, 97);" class="mission-flex">
-                <img src="images/illustrator-2.png" alt="sample-animation">
-                <h2>Vision</h2>
-                <p>MAKE THE CAPABILITY TO BUILD ANY KINDS OF WEBSITE</p>
-            </div>
-            <div style="background-color: rgb(223, 89, 89);" class="mission-flex">
-                <img src="images/illustrator-3.png" alt="sample-animation">
-                <h2>Goals</h2>
-                <p>THRIVE AS A PROFESSIONAL WEB DEVELOPER IN THE WORLD OF WEB DEVELOPMENT</p>
-            </div>
+
+    <!-- Education -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Academic Education</h2>
+        <span class="section-tag">Medium of Instruction: English</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-meta">
+            <span class="badge badge-q1">Postgraduate Degree</span>
+            <span>Medium of Instruction: English</span>
+          </div>
+          <h3>M.Sc. in Nuclear Engineering</h3>
+          <p><strong>Chittagong University of Engineering &amp; Technology (CUET)</strong>, Chattogram, Bangladesh</p>
+          <ul>
+            <li><strong>Status:</strong> All coursework and degree requirements completed; thesis defense pending.</li>
+            <li><strong>Thesis:</strong> <em>Monte Carlo neutronic analysis of Er<sub>2</sub>O<sub>3</sub> discrete burnable-absorber rods in a VVER-1200 fuel assembly</em>.</li>
+          </ul>
         </div>
+        <div class="card">
+          <div class="card-meta">
+            <a href="https://badges.wes.org/Evidence?i=94b9947b-175d-4e28-aa87-8b45d1860cef&type=us" target="_blank" rel="noopener" class="badge badge-navy" style="text-decoration:none;">WES US-Equivalent Verified &nearr;</a>
+            <span>North American Curriculum</span>
+          </div>
+          <h3>B.Sc. in Electrical &amp; Electronic Engineering</h3>
+          <p><strong>East Delta University (EDU)</strong>, Chattogram, Bangladesh</p>
+          <ul>
+            <li><strong>Honors:</strong> Dean&rsquo;s List Awardee; Commonwealth of Learning (Canada) &ndash; Coursera Google Scholarship recipient.</li>
+            <li><strong>Undergraduate Thesis:</strong> <em>Study of Faulty Inverter Detection for Solar Power Plants Using Machine Learning</em>.</li>
+          </ul>
+        </div>
+      </div>
     </section>
-    <section class="intro" id="background">
-        <div class="intro-flex">
-            <img src="images/coding.png" alt="sample-coding-photo">
+
+    <!-- Explore Portfolio by Category -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Portfolio Directory by Category</h2>
+        <span class="section-tag">Dedicated Pages</span>
+      </div>
+      <div class="grid-3">
+        <a href="research.html" class="nav-card">
+          <div>
+            <div class="nav-card-kicker">01 &bull; Scholarship</div>
+            <h3>Research &amp; Publications</h3>
+            <p>Peer-reviewed publications auto-synced with Google Scholar &amp; ORCID, copyable BibTeX citations, VVER-1200 findings, and HPC benchmarks.</p>
+          </div>
+          <span class="nav-card-link">View Research Page &rarr;</span>
+        </a>
+        <a href="experience.html" class="nav-card">
+          <div>
+            <div class="nav-card-kicker">02 &bull; Experience &amp; Service</div>
+            <h3>Experience &amp; Leadership</h3>
+            <p>Postgraduate &amp; undergraduate research experience, 114 MW power plant electrical apprenticeship, science tutoring, and IEEE Chairmanship.</p>
+          </div>
+          <span class="nav-card-link">View Experience Page &rarr;</span>
+        </a>
+        <a href="skills.html" class="nav-card">
+          <div>
+            <div class="nav-card-kicker">03 &bull; Competencies</div>
+            <h3>Technical &amp; Engineering Skills</h3>
+            <p>Interactive taxonomy of reactor physics codes, SLURM/MPI HPC tools, Python/C++ scientific stacks, ML frameworks, and power instrumentation.</p>
+          </div>
+          <span class="nav-card-link">View Skills Page &rarr;</span>
+        </a>
+        <a href="moocs.html" class="nav-card">
+          <div>
+            <div class="nav-card-kicker">04 &bull; Continuous Learning</div>
+            <h3>MOOCs &amp; Industrial Training</h3>
+            <p>Complete searchable record of 9 Coursera Specializations, 69 university courses with verified certificate links, and TICI-BCIC training.</p>
+          </div>
+          <span class="nav-card-link">View MOOCs Page &rarr;</span>
+        </a>
+        <a href="affiliations.html" class="nav-card">
+          <div>
+            <div class="nav-card-kicker">05 &bull; Credentials &amp; Network</div>
+            <h3>Affiliations &amp; Contact</h3>
+            <p>Official MIET (UK), IEEE, IEEE Young Professionals, and IAENG membership credentials, researcher profiles, and direct contact details.</p>
+          </div>
+          <span class="nav-card-link">View Affiliations Page &rarr;</span>
+        </a>
+        <div class="card" style="background: var(--bg-subtle); border-style: dashed;">
+          <div class="nav-card-kicker">Research Profiles &amp; Collaboration</div>
+          <h3>Academic Profiles &amp; Inquiries</h3>
+          <p>Connect via ORCID, Google Scholar, LinkedIn, or email for computational nuclear engineering and scientific computing collaborations.</p>
+          <div style="margin-top:0.5rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
+            <a href="https://orcid.org/0000-0003-0138-8679" target="_blank" rel="noopener" class="btn btn-secondary" style="font-size:0.82rem; padding:0.45rem 0.85rem;">ORCID Profile</a>
+            <a href="https://scholar.google.com/citations?user=HHUbrZkAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener" class="btn btn-ghost" style="font-size:0.82rem; padding:0.45rem 0.85rem;">Google Scholar</a>
+          </div>
         </div>
-        <div class="intro-flex">
-            <h1>Develop</h1>
-            <h1>Without limits</h1>
-            <p>With the proper guide-line, hard work, and effort, you can achieve anything. Yes, we will help you to grow it!</p>
-            <a class="link-button" href="#">Read more</a>
-        </div>
+      </div>
     </section>
-    <section class="intro" id="background2">
-        <div class="intro-flex">
-            <h1>Know Our</h1>
-            <h1>Global Community</h1>
-            <p>Here you can find our highly experienced instructors and community members from all over the world. It will help you grow a strong professional network.</p>
-            <a class="link-button" href="#">Read more</a>
-        </div>
-        <div class="intro-flex">
-            <img src="images/project.png" alt="project-work-photo">
-        </div>
-    </section>
-    <section>
-        <hr>
-        <h1 style="text-align: center;">Interested in <span>e-Learning</span> ?</h1>
-        <div class="intro">
-            <div class="intro-flex" id="coding-image">
-                <img src="images/partner.png" alt="partner-logos">
-            </div>
-            <div class="intro-flex">
-                <h1>Grab Your Chance <Span>Today<span> !</h1>
-           
-                <h1>Learn with our <span>e-Learning</span> partners</h1>
-                <p>Our courses provide you the opportunity to learn from and collaborate with eLearning experts. Coursera, MicroStrategy, Oracle, Google Cloud and more. To register, click bellow:</p>
-                <a class="link-button" target="blank" href="https://web.programming-hero.com/register">Register Here!</a>
-            </div>
-            <hr>
-        </div>
-    </section>
-    <footer>
-        <h1><i>Mission <span>2022</span></i></h1>
-        <h4>Hard work, Perseverance, and Determination for 2022</h4>
-    </footer>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-name">Tasnimul Fahim Tanvir, MIET</div>
+        <div>M.Sc. Researcher in Nuclear Engineering (CUET) &bull; Chattogram, Bangladesh</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="research.html">Research</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="moocs.html">MOOCs</a>
+        <a href="affiliations.html">Affiliations</a>
+        <a href="https://orcid.org/0000-0003-0138-8679" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://scholar.google.com/citations?user=HHUbrZkAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://www.researchgate.net/profile/Tasnimul-Fahim-Tanvir" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="https://linkedin.com/in/fahimtanvir21" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:tasnimul.fahim.tanvir@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
