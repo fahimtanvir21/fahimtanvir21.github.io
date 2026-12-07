@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technical &amp; Engineering Skills | Tasnimul Fahim Tanvir</title>
+  <meta name="description" content="Categorized technical competencies in Monte Carlo reactor physics, HPC, scientific Python, machine learning, multiphysics simulation, and power plant engineering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+    <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Tasnimul Fahim Tanvir Home">
+        <span class="brand-hex" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <polygon points="12 2 20.66 7 20.66 17 12 22 3.34 17 3.34 7 12 2"></polygon>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Tasnimul Fahim Tanvir</span>
+          <span class="brand-sub">Nuclear Engineering &amp; Scientific Computing</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="research.html">Research & Publications</a></li>
+          <li><a href="experience.html">Experience & Leadership</a></li>
+          <li><a href="skills.html" class="active">Technical Skills</a></li>
+          <li><a href="moocs.html">MOOCs & Training</a></li>
+          <li><a href="affiliations.html">Affiliations & Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Overview</a> / Technical Skills</div>
+      <h1>Technical &amp; Engineering Competencies</h1>
+      <p>Structured overview of computational reactor physics codes, high-performance computing environments, scientific programming stacks, machine learning tools, and industrial electrical systems.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="section">
+      <div class="filter-bar" role="region" aria-label="Filter skills by category">
+        <button type="button" class="filter-btn active" data-filter="all">All Domains (7)</button>
+        <button type="button" class="filter-btn" data-filter="nuclear">Nuclear &amp; Monte Carlo</button>
+        <button type="button" class="filter-btn" data-filter="hpc">HPC &amp; Linux</button>
+        <button type="button" class="filter-btn" data-filter="programming">Scientific Programming</button>
+        <button type="button" class="filter-btn" data-filter="ml">Data Science &amp; ML</button>
+        <button type="button" class="filter-btn" data-filter="simulation">Engineering Simulation</button>
+        <button type="button" class="filter-btn" data-filter="electrical">Power &amp; Instrumentation</button>
+        <input type="search" id="page-search" class="search-input" placeholder="Search a tool, code, or skill (e.g. OpenMC, SLURM, PyTorch)..." aria-label="Search skills" />
+      </div>
+
+      <div class="grid-2">
+        <!-- 1. Nuclear & Monte Carlo -->
+        <div class="card" data-category="nuclear">
+          <div class="card-meta">
+            <span class="badge badge-q1">Core Research Domain</span>
+          </div>
+          <h3>Monte Carlo &amp; Reactor Physics Codes</h3>
+          <p>Stochastic neutron transport, pin-cell &amp; full-assembly modeling, depletion kinetics, and cross-section library handling.</p>
+          <div class="tag-cloud">
+            <span class="skill-tag highlight">OpenMC (Primary)</span>
+            <span class="skill-tag highlight">ENDF/B-VIII.0 Nuclear Data</span>
+            <span class="skill-tag">MCNP6 (Working Knowledge)</span>
+            <span class="skill-tag">SERPENT (Working Knowledge)</span>
+            <span class="skill-tag">Geant4 (Working Knowledge)</span>
+            <span class="skill-tag">FLUKA (Working Knowledge)</span>
+            <span class="skill-tag">Full-Cycle Burnup Depletion</span>
+            <span class="skill-tag">Reactivity Coefficients (DTC / MTC)</span>
+            <span class="skill-tag">Criticality Safety (k<sub>eff</sub>)</span>
+          </div>
+        </div>
+
+        <!-- 2. HPC & Computing Environment -->
+        <div class="card" data-category="hpc">
+          <div class="card-meta">
+            <span class="badge badge-navy">Cluster Computing</span>
+          </div>
+          <h3>High-Performance Computing (HPC) &amp; Systems</h3>
+          <p>Distributed parallel simulation campaigns and reproducible environments on multi-node research clusters.</p>
+          <div class="tag-cloud">
+            <span class="skill-tag highlight">SLURM Workload Manager</span>
+            <span class="skill-tag highlight">OpenMPI / MPI-Parallel Execution</span>
+            <span class="skill-tag highlight">Linux / Unix (Ubuntu)</span>
+            <span class="skill-tag">AMD EPYC 9334 Cluster Nodes (BdREN)</span>
+            <span class="skill-tag">SSH Remote Workflows</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Conda Environments</span>
+          </div>
+        </div>
+
+        <!-- 3. Scientific Programming -->
+        <div class="card" data-category="programming">
+          <div class="card-meta">
+            <span class="badge badge-teal">Software Engineering</span>
+          </div>
+          <h3>Scientific Programming &amp; Data Pipelines</h3>
+          <p>Modular simulation automation, HDF5 statepoint parsing, numerical post-processing, and version-controlled workflows.</p>
+          <div class="tag-cloud">
+            <span class="skill-tag highlight">Python 3.x</span>
+            <span class="skill-tag highlight">NumPy</span>
+            <span class="skill-tag highlight">Matplotlib</span>
+            <span class="skill-tag highlight">HDF5 Statepoint Handling</span>
+            <span class="skill-tag">C / C++</span>
+            <span class="skill-tag">MATLAB</span>
+            <span class="skill-tag">Bash Scripting</span>
+            <span class="skill-tag">R</span>
+            <span class="skill-tag">Plotly</span>
+            <span class="skill-tag">argparse &amp; pickle Pipelines</span>
+            <span class="skill-tag">Git / GitHub / GitLab</span>
+            <span class="skill-tag">Jupyter Notebook &amp; VS Code</span>
+          </div>
+        </div>
+
+        <!-- 4. Data Science & Machine Learning -->
+        <div class="card" data-category="ml">
+          <div class="card-meta">
+            <span class="badge badge-navy">AI &amp; Statistical Modeling</span>
+          </div>
+          <h3>Data Science &amp; Machine Learning</h3>
+          <p>Predictive modeling, fault diagnostics, dimensionality reduction, and statistical inference grounded in university specializations.</p>
+          <div class="tag-cloud">
+            <span class="skill-tag highlight">PyTorch</span>
+            <span class="skill-tag highlight">Scikit-learn</span>
+            <span class="skill-tag">Deep Neural Networks &amp; CNNs</span>
+            <span class="skill-tag">Principal Component Analysis (PCA)</span>
+            <span class="skill-tag">Bayesian &amp; Statistical Inference</span>
+            <span class="skill-tag">Regression &amp; Classification</span>
+            <span class="skill-tag">Cluster &amp; Pattern Analysis</span>
+            <span class="skill-tag">Multi-Criteria Decision Analysis (MCDA)</span>
+          </div>
+        </div>
+
+        <!-- 5. Engineering Simulation -->
+        <div class="card" data-category="simulation">
+          <div class="card-meta">
+            <span class="badge badge-teal">Multiphysics &amp; Embedded</span>
+          </div>
+          <h3>Engineering Simulation &amp; Hardware Prototyping</h3>
+          <p>Control-system modeling, circuit simulation, CAD schematics, and working familiarity with continuum and atomistic solvers.</p>
+          <div class="tag-cloud">
+            <span class="skill-tag highlight">MATLAB / Simulink</span>
+            <span class="skill-tag">NI Multisim</span>
+            <span class="skill-tag">AutoCAD Electrical (Basic)</span>
+            <span class="skill-tag">Arduino Microcontrollers</span>
+            <span class="skill-tag">COMSOL Multiphysics (Working Knowledge)</span>
+            <span class="skill-tag">LAMMPS Molecular Dynamics (Working Knowledge)</span>
+            <span class="skill-tag">OpenFOAM (Working Knowledge)</span>
+            <span class="skill-tag">ANSYS Fluent (Working Knowledge)</span>
+            <span class="skill-tag">ParaView (Working Knowledge)</span>
+          </div>
+        </div>
+
+        <!-- 6. Power Plant & Electrical Engineering -->
+        <div class="card" data-category="electrical">
+          <div class="card-meta">
+            <span class="badge badge-navy">Industrial Field Experience</span>
+          </div>
+          <h3>Power Systems, Switchgear &amp; Instrumentation</h3>
+          <p>Hands-on maintenance, testing, and safety operations from a 114 MW heavy fuel oil power station and TICI-BCIC industrial training.</p>
+          <div class="tag-cloud">
+            <span class="skill-tag highlight">11 kV Synchronous Alternators (ABB AMG1600/1120)</span>
+            <span class="skill-tag highlight">HV Vacuum Circuit Breakers (Schneider HVX17)</span>
+            <span class="skill-tag">85 MVA Power Transformers</span>
+            <span class="skill-tag">Megger Insulation &amp; Earth Resistance Testing</span>
+            <span class="skill-tag">W&auml;rtsil&auml; 18V50/20V32 Engine &amp; UNIC Systems</span>
+            <span class="skill-tag">PLC, SCADA &amp; DCS (Basic)</span>
+            <span class="skill-tag">TIA Portal v15.0 (Basic)</span>
+            <span class="skill-tag">Root Cause Analysis (RCA)</span>
+            <span class="skill-tag">High-Voltage, Fire &amp; Explosion Safety</span>
+          </div>
+        </div>
+
+        <!-- 7. Scientific Writing & Languages -->
+        <div class="card" data-category="programming nuclear">
+          <div class="card-meta">
+            <span class="badge badge-q1">Academic Communication</span>
+          </div>
+          <h3>Scientific Documentation &amp; Languages</h3>
+          <p>End-to-end authoring of peer-reviewed journal articles, thesis monographs, and structured technical reports.</p>
+          <div class="tag-cloud">
+            <span class="skill-tag highlight">LaTeX</span>
+            <span class="skill-tag highlight">Peer-Reviewed Manuscript Writing</span>
+            <span class="skill-tag">Markdown &amp; Technical Documentation</span>
+            <span class="skill-tag">English (Professional Working Proficiency &bull; MOI)</span>
+            <span class="skill-tag">Bengali (Native)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-name">Tasnimul Fahim Tanvir, MIET</div>
+        <div>M.Sc. Researcher in Nuclear Engineering (CUET) &bull; Chattogram, Bangladesh</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="research.html">Research</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="moocs.html">MOOCs</a>
+        <a href="affiliations.html">Affiliations</a>
+        <a href="https://orcid.org/0000-0003-0138-8679" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://scholar.google.com/citations?user=HHUbrZkAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://www.researchgate.net/profile/Tasnimul-Fahim-Tanvir" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="https://linkedin.com/in/fahimtanvir21" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:tasnimul.fahim.tanvir@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
