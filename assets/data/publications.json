@@ -1,0 +1,25 @@
+{
+  "scholar_user_id": "HHUbrZkAAAAJ",
+  "scholar_profile_url": "https://scholar.google.com/citations?user=HHUbrZkAAAAJ&hl=en&oi=ao",
+  "orcid": "0000-0003-0138-8679",
+  "total_citations": 0,
+  "h_index": 0,
+  "publications": [
+    {
+      "title": "Monte Carlo Neutronic Analysis of Er2O3 Discrete Burnable Absorber Rods in a VVER-1200 Fuel Assembly",
+      "authors": "Tanvir TF, Pramanik MMR",
+      "venue": "Nuclear Engineering and Technology, Volume 58, Issue 12",
+      "doi": "10.1016/j.net.2026.104554",
+      "url": "https://doi.org/10.1016/j.net.2026.104554",
+      "citations": 0
+    },
+    {
+      "title": "Neutronic Performance of Accident-Tolerant Fuel Configurations in a PWR-Type Small Modular Reactor Assembly: A Monte Carlo Study Using OpenMC",
+      "authors": "Tanvir TF, Pramanik MMR",
+      "venue": "Kerntechnik, Volume 91, Issue 6",
+      "doi": "10.1515/kern-2026-0056",
+      "url": "https://doi.org/10.1515/kern-2026-0056",
+      "citations": 0
+    }
+  ]
+}
